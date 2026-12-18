@@ -1,0 +1,484 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Instant</title>
+<meta name="claude:search" content="Brand website for Instant, a home services app for Lahore where nearby verified providers bid on your job and you choose the price. Modeled on a ride-hailing company site: bold headlines, a phone mockup, service cards, safety, neighbourhoods, earn-with-us and app download sections. Blue, clean and friendly.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap">
+<style>
+/* Layout: sticky header, bold blue hero with phone mockup, then airy full-width sections with big headlines and a highlighted key word, like a consumer app brand site. */
+:root {
+  --bg: #FFFFFF;
+  --surface: #F3F6FF;
+  --ink: #0A1A3F;
+  --muted: #53648A;
+  --line: #DCE4F7;
+  --blue: #1F4DFF;
+  --blue-text: #1A3FD0;
+  --tint: #DCE6FF;
+  --on-blue: #FFFFFF;
+  --hero-bg: #0B2A9E;
+  --hero-fg: #FFFFFF;
+  --hero-soft: #C9D6FF;
+  --good: #0E8F5A;
+  --font: "Manrope", "Segoe UI", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #070F26; --surface: #0E1B40; --ink: #EAF0FF; --muted: #9FB0D6; --line: #1F3166;
+    --blue: #7B99FF; --blue-text: #9DB3FF; --tint: #17295F; --on-blue: #06123A; --hero-bg: #0A1C5E;
+    --good: #4CD59A; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #070F26; --surface: #0E1B40; --ink: #EAF0FF; --muted: #9FB0D6; --line: #1F3166;
+  --blue: #7B99FF; --blue-text: #9DB3FF; --tint: #17295F; --on-blue: #06123A; --hero-bg: #0A1C5E;
+  --good: #4CD59A; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { background: var(--bg); color: var(--ink); font-family: var(--font); font-weight: 500; font-size: 17px; line-height: 1.55; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); background: var(--bg); z-index: 30; }
+h1, h2, h3 { margin: 0; font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; text-wrap: balance; }
+p { margin: 0; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; border-radius: 8px; }
+.wrap { max-width: 1160px; margin-inline: auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+mark { --mk: var(--tint); background: linear-gradient(var(--mk), var(--mk)) center / 100% 78% no-repeat; color: var(--blue-text); padding: 0 0.14em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+section { padding-block: 5rem; }
+h2 { font-size: clamp(2rem, 4.6vw, 3.2rem); max-width: 18ch; }
+.sub { color: var(--muted); font-size: 1.1rem; margin-top: 1rem; max-width: 52ch; }
+.ic { width: 1.6rem; height: 1.6rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.link { font-weight: 800; text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; color: var(--blue-text); }
+.link::after { content: "\2192"; transition: transform .2s; }
+.link:hover::after { transform: translateX(4px); }
+.btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.85rem 1.5rem; border-radius: 999px; font: inherit; font-weight: 800; text-decoration: none; border: 2px solid transparent; cursor: pointer; }
+.btn-blue { background: var(--blue); color: var(--on-blue); }
+.btn-white { background: #fff; color: #0B2A9E; }
+.btn-line { border-color: currentColor; background: transparent; }
+
+/* header */
+header.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 40; background: var(--bg); border-bottom: 1px solid var(--line); }
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4.2rem; }
+.logo { font-weight: 800; font-size: 1.7rem; letter-spacing: -0.04em; text-decoration: none; display: flex; align-items: center; gap: 0.4rem; color: var(--ink); }
+.logo svg { width: 26px; height: 26px; fill: var(--blue); }
+.links { display: flex; gap: 1.6rem; align-items: center; font-weight: 700; font-size: 0.95rem; }
+.links a { text-decoration: none; color: var(--ink); }
+.links a:hover { color: var(--blue-text); }
+.bar-right { display: flex; gap: 0.6rem; align-items: center; }
+.bar .btn { padding: 0.55rem 1.1rem; font-size: 0.92rem; }
+.menu-btn { display: none; background: none; border: 1px solid var(--line); border-radius: 999px; padding: 0.5rem 0.9rem; font: inherit; font-weight: 700; color: var(--ink); cursor: pointer; }
+
+/* hero */
+.hero { background: var(--hero-bg); color: var(--hero-fg); padding-block: 4.5rem 5rem; overflow: hidden; }
+.hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 3rem; align-items: center; }
+.hero-grid > * { min-width: 0; }
+.hero h1 { font-size: clamp(2.8rem, 6vw, 4.8rem); line-height: 1.2; }
+.hero mark { --mk: #CFE0FF; color: #0B2A9E; }
+.hero p.lead { color: var(--hero-soft); font-size: 1.2rem; margin-top: 1.9rem; max-width: 40ch; }
+.hero .btns { display: flex; gap: 0.8rem; flex-wrap: wrap; margin-top: 2rem; }
+.feel { margin-top: 2.5rem; display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 800; color: var(--hero-soft); font-size: 0.95rem; }
+.feel i { width: 10px; height: 10px; background: #7B99FF; border-radius: 50%; }
+
+/* phone */
+.phone { width: min(300px, 100%); margin-inline: auto; background: #fff; color: #0A1A3F; border: 9px solid #040C26; border-radius: 40px; padding: 1.1rem 0.9rem 1.2rem; box-shadow: 0 30px 70px rgba(0,0,0,0.35); }
+.phone .notch { width: 70px; height: 6px; background: #040C26; border-radius: 6px; margin: 0 auto 0.9rem; }
+.phone h3 { font-size: 1.15rem; letter-spacing: -0.02em; }
+.phone small { color: #53648A; font-weight: 600; font-size: 0.78rem; display: block; margin: 0.2rem 0 0.8rem; }
+.po { border: 1px solid #DCE4F7; border-radius: 14px; padding: 0.6rem; display: grid; grid-template-columns: auto 1fr auto; gap: 0.6rem; align-items: center; margin-bottom: 0.5rem; background: #fff; transition: border-color .2s, background .2s; }
+.po > * { min-width: 0; }
+.po.on { border-color: #0E8F5A; background: #EAFBF3; }
+.po .av { width: 34px; height: 34px; border-radius: 50%; background: #DCE6FF; color: #1A3FD0; display: grid; place-items: center; font-weight: 800; font-size: 0.9rem; }
+.po b { font-size: 0.86rem; display: block; line-height: 1.2; }
+.po span { font-size: 0.7rem; color: #53648A; font-weight: 600; }
+.po .pr { text-align: right; font-weight: 800; font-size: 0.85rem; }
+.po button { display: block; margin-top: 0.2rem; margin-left: auto; font: inherit; font-size: 0.7rem; font-weight: 800; padding: 0.2rem 0.6rem; border-radius: 999px; border: 0; background: #1F4DFF; color: #fff; cursor: pointer; }
+.phone .msg { font-size: 0.75rem; font-weight: 700; color: #0E8F5A; min-height: 1.2em; margin-top: 0.4rem; text-align: center; }
+
+/* promo carousel */
+.promos { padding-block: 3rem 1rem; }
+.rail-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; flex-wrap: wrap; }
+.arrows { display: flex; gap: 0.5rem; }
+.arrows button { width: 2.8rem; height: 2.8rem; border-radius: 50%; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font: inherit; font-size: 1.2rem; cursor: pointer; }
+.arrows button:hover { background: var(--surface); }
+.rail { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-block: 1.5rem; scrollbar-width: none; min-width: 0; }
+.rail::-webkit-scrollbar { display: none; }
+.promo { flex: 0 0 min(82%, 380px); min-width: 0; scroll-snap-align: start; border-radius: 24px; padding: 1.6rem; min-height: 330px; display: flex; flex-direction: column; justify-content: space-between; gap: 1.5rem; }
+.promo h3 { font-size: 1.7rem; }
+.promo .ic { width: 3.2rem; height: 3.2rem; stroke-width: 1.5; }
+.p1 { background: var(--hero-bg); color: #fff; }
+.p2 { background: var(--tint); color: var(--ink); }
+.p3 { background: var(--ink); color: var(--bg); }
+.p4 { background: var(--blue); color: var(--on-blue); }
+.p5 { background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
+.promo .link { color: inherit; }
+
+/* services */
+.cards3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-top: 2.5rem; }
+.card { background: var(--surface); border-radius: 24px; padding: 1.8rem; display: flex; flex-direction: column; gap: 1rem; min-width: 0; }
+.card .art { height: 150px; border-radius: 16px; background: var(--tint); display: grid; place-items: center; color: var(--blue-text); }
+.card .art .ic { width: 4.5rem; height: 4.5rem; stroke-width: 1.4; }
+.card h3 { font-size: 1.6rem; }
+.card p { color: var(--muted); }
+.card ul { list-style: none; margin: 0.4rem 0 0; padding: 0; display: grid; gap: 0.5rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 2.5rem; }
+.chip { display: inline-flex; align-items: center; gap: 0.6rem; padding: 0.7rem 1.1rem; border: 1px solid var(--line); border-radius: 999px; font-weight: 700; background: var(--bg); }
+.chip .ic { width: 1.3rem; height: 1.3rem; color: var(--blue-text); }
+.chip em { font-style: normal; font-size: 0.7rem; font-weight: 800; padding: 0.15rem 0.5rem; background: var(--surface); color: var(--muted); border-radius: 999px; text-transform: uppercase; letter-spacing: 0.06em; }
+
+/* how */
+.how { background: var(--surface); }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-top: 2.5rem; counter-reset: s; }
+.step { background: var(--bg); border-radius: 24px; padding: 1.8rem; counter-increment: s; }
+.step::before { content: counter(s); display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 50%; background: var(--blue); color: var(--on-blue); font-weight: 800; margin-bottom: 1.2rem; }
+.step h3 { font-size: 1.5rem; }
+.step p { color: var(--muted); margin-top: 0.6rem; }
+
+/* safety */
+.safety { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 3.5rem; align-items: center; }
+.safety > * { min-width: 0; }
+.shield { background: var(--hero-bg); color: #fff; border-radius: 28px; aspect-ratio: 1 / 1; max-width: 100%; display: grid; place-items: center; }
+.shield .ic { width: 45%; height: 45%; stroke-width: 1.2; color: #CFE0FF; }
+.feat { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem 1.6rem; margin-top: 2rem; }
+.feat div { display: flex; gap: 0.8rem; align-items: flex-start; min-width: 0; }
+.feat .ic { color: var(--blue-text); margin-top: 0.15rem; }
+.feat b { display: block; }
+.feat span { color: var(--muted); font-size: 0.92rem; display: block; }
+
+/* earn */
+.earn { background: var(--hero-bg); color: #fff; }
+.earn-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 3rem; align-items: center; }
+.earn-grid > * { min-width: 0; }
+.earn mark { --mk: #CFE0FF; color: #0B2A9E; }
+.earn .sub { color: var(--hero-soft); }
+.earn ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.8rem; }
+.earn li { display: flex; gap: 0.8rem; align-items: center; background: rgba(255,255,255,0.1); padding: 1rem 1.2rem; border-radius: 16px; font-weight: 700; }
+.earn li .ic { color: #CFE0FF; }
+.earn .btns { margin-top: 2rem; display: flex; gap: 0.8rem; flex-wrap: wrap; }
+
+/* neighbourhoods */
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.9rem; margin-top: 2.5rem; }
+.tile { background: var(--surface); border-radius: 18px; padding: 1.2rem 1.3rem; min-height: 110px; display: flex; flex-direction: column; justify-content: space-between; gap: 1rem; font-weight: 800; font-size: 1.2rem; letter-spacing: -0.02em; min-width: 0; }
+.tile small { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); font-weight: 800; }
+.tile.first { background: var(--blue); color: var(--on-blue); }
+.tile.first small { color: inherit; opacity: 0.85; }
+
+/* seasonal */
+.news { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-top: 2.5rem; }
+.news article { border: 1px solid var(--line); border-radius: 24px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+.news .img { height: 150px; display: grid; place-items: center; background: var(--tint); color: var(--blue-text); }
+.news .img .ic { width: 3.6rem; height: 3.6rem; stroke-width: 1.4; }
+.news .body { padding: 1.4rem; display: grid; gap: 0.6rem; }
+.news small { color: var(--muted); font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.72rem; }
+.news h3 { font-size: 1.35rem; }
+.news p { color: var(--muted); font-size: 0.95rem; }
+
+/* get app */
+.getapp { background: var(--surface); }
+.getapp-inner { background: var(--blue); color: var(--on-blue); border-radius: 32px; padding: clamp(2rem, 5vw, 4rem); display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 2rem; align-items: center; }
+.getapp-inner > * { min-width: 0; }
+.getapp h2 { color: inherit; max-width: 16ch; }
+.getapp mark { --mk: rgba(255,255,255,0.92); color: #0B2A9E; }
+.getapp .sub { color: inherit; opacity: 0.9; }
+.stores { display: grid; gap: 0.8rem; }
+.store { background: #040C26; color: #fff; border-radius: 14px; padding: 0.8rem 1.2rem; display: flex; align-items: center; gap: 0.9rem; }
+.store small { display: block; font-size: 0.7rem; opacity: 0.75; font-weight: 700; }
+.store b { font-size: 1.15rem; letter-spacing: -0.02em; }
+.store.off { background: transparent; border: 2px dashed currentColor; color: inherit; }
+
+/* footer */
+footer { padding-block: 4rem 2.5rem; border-top: 1px solid var(--line); }
+.fcols { display: grid; grid-template-columns: 1.4fr repeat(5, 1fr); gap: 2rem; }
+.fcols > * { min-width: 0; }
+.fcols h4 { margin: 0 0 0.8rem; font-size: 0.95rem; }
+.fcols ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.5rem; font-size: 0.92rem; }
+.fcols a { text-decoration: none; color: var(--muted); }
+.fcols a:hover { color: var(--blue-text); }
+.legal { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.85rem; display: grid; gap: 0.6rem; max-width: 80ch; }
+
+@media (max-width: 980px) {
+  .links { display: none; position: absolute; left: 0; right: 0; top: 100%; background: var(--bg); border-bottom: 1px solid var(--line); flex-direction: column; align-items: flex-start; gap: 1rem; padding: 1rem max(16px, env(safe-area-inset-left, 0px)) 1.4rem; }
+  .links.open { display: flex; }
+  .menu-btn { display: inline-block; }
+  .hero-grid, .safety, .earn-grid, .getapp-inner { grid-template-columns: 1fr; }
+  .cards3, .steps, .news { grid-template-columns: 1fr; }
+  .tiles { grid-template-columns: repeat(2, 1fr); }
+  .fcols { grid-template-columns: 1fr 1fr 1fr; }
+  .fcols > :first-child { grid-column: 1 / -1; }
+  section { padding-block: 3.5rem; }
+  .shield { max-width: 320px; }
+}
+@media (max-width: 520px) {
+  .feat { grid-template-columns: 1fr; }
+  .fcols { grid-template-columns: 1fr 1fr; }
+  .bar .btn { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } html { scroll-behavior: auto; } }
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.3 8 11 4.6-1.7 8-6 8-11V5l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="M19 17v4M17 19h4"/></symbol>
+    <symbol id="i-appl" viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="2"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8 6h2"/></symbol>
+    <symbol id="i-paint" viewBox="0 0 24 24"><rect x="4" y="3" width="14" height="6" rx="1"/><path d="M18 6h2v5H10v4"/><rect x="8" y="15" width="4" height="6" rx="1"/></symbol>
+    <symbol id="i-ruler" viewBox="0 0 24 24"><rect x="2" y="8" width="20" height="8" rx="1"/><path d="M6 8v4M10 8v3M14 8v4M18 8v3"/></symbol>
+    <symbol id="i-bug" viewBox="0 0 24 24"><ellipse cx="12" cy="14" rx="4" ry="6"/><circle cx="12" cy="7" r="2"/><path d="M8 10 4 7M16 10l4-3M8 15H3M16 15h5M9 20l-3 2M15 20l3 2"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3"/></symbol>
+    <symbol id="i-id" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><circle cx="9" cy="11" r="2.2"/><path d="M5.5 16c.7-1.8 2-2.5 3.5-2.5s2.8.7 3.5 2.5M15 10h4M15 13.5h3"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M10.5 18.5h3"/></symbol>
+    <symbol id="i-sos" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v6M12 16.2v.1"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M16 12h5.5M2.5 9h19"/><circle cx="16.5" cy="12" r=".6"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.7 6.3.8-4.6 4.3 1.2 6.2L12 17l-5.6 3 1.2-6.2L3 9.5l6.3-.8L12 3Z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-8 5-14 15-14 0 10-6 15-14 15"/><path d="M5 19c3-5 6-7 10-9"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5Z"/></symbol>
+    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.5-9A6 6 0 0 1 18 9.5 4.3 4.3 0 0 1 17.5 18H7Z"/><path d="M9 21l1-2M13 21l1-2"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Instant home">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 4 14h6l-1.5 8L20 9.5h-6.5L13.5 2Z"/></svg>Instant
+    </a>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#earn">Earn with Instant</a>
+      <a href="#safety">Safety</a>
+      <a href="#areas">Neighbourhoods</a>
+      <a href="#now">Right now</a>
+    </nav>
+    <div class="bar-right">
+      <a class="btn btn-blue" href="#app">Get the app</a>
+      <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="links">Menu</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding-block:4.5rem 5rem">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Trusted help at your door, for the <mark>price you choose</mark>.</h1>
+      <p class="lead">Post a job in Lahore. Verified providers nearby send you live offers within minutes. You pick the one that suits you.</p>
+      <div class="btns">
+        <a class="btn btn-white" href="#app">Download the app</a>
+        <a class="btn btn-line" href="#how">How it works</a>
+      </div>
+      <div class="feel"><i></i>Fast. Trusted. Fair.</div>
+    </div>
+    <div class="phone" aria-label="Instant app preview with example offers">
+      <div class="notch"></div>
+      <h3>Leaking tap, kitchen</h3>
+      <small>4 offers · fair-price band PKR 1,000 to 3,000</small>
+      <div class="po"><div class="av">H</div><div><b>Hamza K.</b><span>4.9 · 0.8 km · 12 min</span></div><div class="pr">PKR 2,200<button type="button">Accept</button></div></div>
+      <div class="po"><div class="av">U</div><div><b>Usman R.</b><span>4.8 · 1.2 km · 18 min</span></div><div class="pr">PKR 1,800<button type="button">Accept</button></div></div>
+      <div class="po"><div class="av">Z</div><div><b>Zeeshan M.</b><span>4.6 · 1.9 km · 25 min</span></div><div class="pr">PKR 1,600<button type="button">Accept</button></div></div>
+      <p class="msg" id="phoneMsg" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section class="promos" aria-label="Highlights">
+  <div class="wrap">
+    <div class="rail-head">
+      <h2 style="max-width:22ch">Feel the <mark>fairness</mark>.</h2>
+      <div class="arrows">
+        <button type="button" id="prev" aria-label="Previous">&larr;</button>
+        <button type="button" id="next" aria-label="Next">&rarr;</button>
+      </div>
+    </div>
+    <div class="rail" id="rail" tabindex="0" aria-label="Highlight cards">
+      <article class="promo p1"><svg class="ic"><use href="#i-wallet"/></svg><div><h3>Fair offers on every job</h3></div><a class="link" href="#how">See how bidding works</a></article>
+      <article class="promo p2"><svg class="ic"><use href="#i-id"/></svg><div><h3>Every provider is verified</h3></div><a class="link" href="#safety">Our safety layer</a></article>
+      <article class="promo p3"><svg class="ic"><use href="#i-video"/></svg><div><h3>Meet your provider before they arrive</h3></div><a class="link" href="#how">Video profiles</a></article>
+      <article class="promo p4"><svg class="ic"><use href="#i-snow"/></svg><div><h3>Get your AC ready before summer</h3></div><a class="link" href="#now">Seasonal offers</a></article>
+      <article class="promo p5"><svg class="ic"><use href="#i-pin"/></svg><div><h3>Launching in DHA, Gulberg and Johar Town</h3></div><a class="link" href="#areas">See neighbourhoods</a></article>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>One app, <mark>many</mark> services.</h2>
+    <p class="sub">Whether you need a hand at home or want to earn from your skills, Instant connects you to people nearby.</p>
+    <div class="cards3">
+      <div class="card">
+        <div class="art"><svg class="ic"><use href="#i-pin"/></svg></div>
+        <h3>Help at home</h3>
+        <p>Post a job and compare live offers by price, rating, distance and arrival time.</p>
+        <ul><li><a class="link" href="#how">For households</a></li><li><a class="link" href="#how">For students and renters</a></li></ul>
+      </div>
+      <div class="card">
+        <div class="art"><svg class="ic"><use href="#i-bolt"/></svg></div>
+        <h3>Earn with Instant</h3>
+        <p>Set your own price on every offer and get a steady, visible source of work.</p>
+        <ul><li><a class="link" href="#earn">For technicians</a></li><li><a class="link" href="#earn">For cleaners and helpers</a></li></ul>
+      </div>
+      <div class="card">
+        <div class="art"><svg class="ic"><use href="#i-appl"/></svg></div>
+        <h3>For offices and landlords</h3>
+        <p>Regular maintenance and cleaning across many units, with invoices and repeat service.</p>
+        <ul><li><a class="link" href="#app">Get notified</a></li></ul>
+      </div>
+    </div>
+    <div class="chips" aria-label="Service categories">
+      <span class="chip"><svg class="ic"><use href="#i-snow"/></svg>AC service and repair</span>
+      <span class="chip"><svg class="ic"><use href="#i-spark"/></svg>Home cleaning</span>
+      <span class="chip"><svg class="ic"><use href="#i-drop"/></svg>Plumbing</span>
+      <span class="chip"><svg class="ic"><use href="#i-bolt"/></svg>Electrical <em>Soon</em></span>
+      <span class="chip"><svg class="ic"><use href="#i-appl"/></svg>Appliance repair <em>Soon</em></span>
+      <span class="chip"><svg class="ic"><use href="#i-paint"/></svg>Painting <em>Soon</em></span>
+      <span class="chip"><svg class="ic"><use href="#i-ruler"/></svg>Carpentry <em>Soon</em></span>
+      <span class="chip"><svg class="ic"><use href="#i-bug"/></svg>Pest control <em>Soon</em></span>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <h2>Help in <mark>three</mark> taps.</h2>
+    <div class="steps">
+      <div class="step"><h3>Post a job</h3><p>Add photos and your budget. The request goes to online providers nearest you.</p></div>
+      <div class="step"><h3>Compare offers</h3><p>See price, arrival time, rating, distance and an intro video, then choose.</p></div>
+      <div class="step"><h3>Pay and rate</h3><p>Pay with cash, wallet or Raast. In-app payments come with a service guarantee.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="safety">
+  <div class="wrap safety">
+    <div class="shield" aria-hidden="true"><svg class="ic"><use href="#i-shield"/></svg></div>
+    <div>
+      <h2>Your <mark>safety</mark> comes first.</h2>
+      <p class="sub">Letting someone into your home takes trust. We build it into every job, for every customer and every provider.</p>
+      <div class="feat">
+        <div><svg class="ic"><use href="#i-id"/></svg><p><b>CNIC-verified</b><span>Every provider is checked before they can bid.</span></p></div>
+        <div><svg class="ic"><use href="#i-video"/></svg><p><b>Video profiles</b><span>See and hear your provider before you accept.</span></p></div>
+        <div><svg class="ic"><use href="#i-sos"/></svg><p><b>SOS button</b><span>Get help fast from inside the app.</span></p></div>
+        <div><svg class="ic"><use href="#i-share"/></svg><p><b>Share your job</b><span>Send a live link to someone you trust.</span></p></div>
+        <div><svg class="ic"><use href="#i-phone"/></svg><p><b>Masked calls</b><span>Talk without sharing your phone number.</span></p></div>
+        <div><svg class="ic"><use href="#i-shield"/></svg><p><b>Instant Guarantee</b><span>Re-do or refund support on in-app payments.</span></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="earn" id="earn">
+  <div class="wrap earn-grid">
+    <div>
+      <h2>Your skills. Your <mark>price</mark>. Steady work.</h2>
+      <p class="sub">Go online, see jobs near you, and bid what the work is worth. No more waiting by the phone or standing at the adda.</p>
+      <div class="btns">
+        <a class="btn btn-white" href="#app">Become a provider</a>
+        <a class="btn btn-line" href="#safety">How we protect you</a>
+      </div>
+    </div>
+    <ul>
+      <li><svg class="ic"><use href="#i-wallet"/></svg>Set your own price on every offer</li>
+      <li><svg class="ic"><use href="#i-clock"/></svg>Approval within 48 hours</li>
+      <li><svg class="ic"><use href="#i-star"/></svg>Build a public rating and a Top Rated badge</li>
+      <li><svg class="ic"><use href="#i-phone"/></svg>Manage your schedule and earnings in one app</li>
+    </ul>
+  </div>
+</section>
+
+<section id="areas">
+  <div class="wrap">
+    <h2>Starting <mark>close</mark> to you.</h2>
+    <p class="sub">We open one neighbourhood at a time so the first offer arrives fast. Launching in Lahore.</p>
+    <div class="tiles">
+      <div class="tile first">DHA<small>Launching first</small></div>
+      <div class="tile first">Gulberg<small>Launching first</small></div>
+      <div class="tile first">Johar Town<small>Launching first</small></div>
+      <div class="tile">Model Town<small>Next</small></div>
+      <div class="tile">Bahria Town<small>Next</small></div>
+      <div class="tile">Wapda Town<small>Next</small></div>
+      <div class="tile">All of Lahore<small>Coming</small></div>
+      <div class="tile">More cities<small>Later</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="now" style="background:var(--surface)">
+  <div class="wrap">
+    <h2>Right now at <mark>Instant</mark>.</h2>
+    <div class="news">
+      <article><div class="img"><svg class="ic"><use href="#i-snow"/></svg></div><div class="body"><small>Before summer</small><h3>Pre-summer AC service</h3><p>Book a cleaning and gas check before the heat arrives, and compare offers from nearby technicians.</p></div></article>
+      <article><div class="img"><svg class="ic"><use href="#i-moon"/></svg></div><div class="body"><small>Ramadan and Eid</small><h3>Deep cleaning for the festive season</h3><p>Get your home ready, with verified cleaners bidding on your job.</p></div></article>
+      <article><div class="img"><svg class="ic"><use href="#i-cloud"/></svg></div><div class="body"><small>Monsoon</small><h3>Monsoon readiness</h3><p>Fix leaks and wiring faults before the rains, with plumbers and electricians close by.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="getapp" id="app">
+  <div class="wrap">
+    <div class="getapp-inner">
+      <div>
+        <h2>Get <mark>Instant</mark> on your phone.</h2>
+        <p class="sub">Android first, iOS after. New customers get PKR 300 off their first job.</p>
+      </div>
+      <div class="stores">
+        <div class="store"><svg class="ic" style="width:2rem;height:2rem"><use href="#i-phone"/></svg><div><small>Coming soon to</small><b>Google Play</b></div></div>
+        <div class="store off"><svg class="ic" style="width:2rem;height:2rem"><use href="#i-phone"/></svg><div><small>Later</small><b>App Store</b></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fcols">
+      <div>
+        <a class="logo" href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2 4 14h6l-1.5 8L20 9.5h-6.5L13.5 2Z"/></svg>Instant</a>
+        <p style="color:var(--muted);margin-top:0.8rem;max-width:26ch">Hire trusted local help in minutes, at a price you agree on.</p>
+      </div>
+      <div><h4>Why Instant</h4><ul><li><a href="#how">How it works</a></li><li><a href="#services">Services</a></li><li><a href="#now">Seasonal offers</a></li></ul></div>
+      <div><h4>Earn with Instant</h4><ul><li><a href="#earn">Become a provider</a></li><li><a href="#safety">Provider protection</a></li></ul></div>
+      <div><h4>Safety</h4><ul><li><a href="#safety">Verification</a></li><li><a href="#safety">Instant Guarantee</a></li></ul></div>
+      <div><h4>Neighbourhoods</h4><ul><li><a href="#areas">DHA</a></li><li><a href="#areas">Gulberg</a></li><li><a href="#areas">Johar Town</a></li></ul></div>
+      <div><h4>Get the app</h4><ul><li><a href="#app">Google Play</a></li><li><a href="#app">iOS later</a></li></ul></div>
+    </div>
+    <div class="legal">
+      <p>Instant is a technology platform that connects customers with independent service providers. Instant is not a party to agreements made between users.</p>
+      <p>&copy; 2026 Instant. A Group 10 entrepreneurship project at the Information Technology University, Lahore. Provider names and prices shown are examples.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var menuBtn = document.getElementById("menuBtn"), links = document.getElementById("links");
+  menuBtn.addEventListener("click", function () {
+    var open = links.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  links.addEventListener("click", function (e) {
+    if (e.target.tagName === "A") { links.classList.remove("open"); menuBtn.setAttribute("aria-expanded", "false"); }
+  });
+  var rail = document.getElementById("rail");
+  function step(dir) { rail.scrollBy({ left: dir * (rail.querySelector(".promo").offsetWidth + 16), behavior: "smooth" }); }
+  document.getElementById("prev").addEventListener("click", function () { step(-1); });
+  document.getElementById("next").addEventListener("click", function () { step(1); });
+  rail.addEventListener("keydown", function (e) {
+    if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
+    if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
+  });
+  var rows = document.querySelectorAll(".po"), msg = document.getElementById("phoneMsg");
+  rows.forEach(function (r) {
+    r.querySelector("button").addEventListener("click", function () {
+      rows.forEach(function (x) { x.classList.remove("on"); x.querySelector("button").textContent = "Accept"; });
+      r.classList.add("on");
+      r.querySelector("button").textContent = "Accepted";
+      msg.textContent = r.querySelector("b").textContent + " is on the way";
+    });
+  });
+})();
+</script>
+
+</body></html>
